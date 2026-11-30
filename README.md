@@ -2,9 +2,7 @@
 
 Reference implementation of the **CHORD** method. This repository
 contains the core method modules only — enough to understand and build
-on the approach. The full training pipeline, evaluation suites, attack
-implementations, and pretrained signal networks will be released upon
-publication.
+on the approach.
 
 ## Method in one paragraph
 
